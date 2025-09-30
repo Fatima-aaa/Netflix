@@ -1,0 +1,357 @@
+.signup-wrapper {
+  height: 180vh;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.signuppage {
+  background-image: url('../herobg.png');
+  background-size: cover;
+  background-position: center top;
+  min-height: 180vh;
+  padding: 0px;
+  margin: 0px;
+  position: relative;
+  overflow: hidden;
+}
+
+.signuppage::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7); 
+  pointer-events: none;
+  z-index: 1;
+}
+
+.signupheader {
+    margin-left: 100px;
+    margin-right: 100px;
+    position: relative;
+    z-index: 2;
+}
+
+.logo {
+  margin-left: 150px;
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+
+.signupform {
+  position: relative;
+  z-index: 2;
+}
+
+.form-container {
+  background-color: rgba(0, 0, 0, 0.6);
+  width: 450px;
+  height: 700px;
+  display: flex;
+  justify-content: center;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: 5px;
+}
+
+.form-container-inner {
+  width: 315px;
+  height: 500px;
+  margin-top: 50px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-container-inner-upper {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.form-title {
+  line-height: 40px;
+  font-size: 32px;
+  color: white;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+}
+
+.form-content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+}
+
+.custom-input {
+  width: 315px;
+  height: 55px;
+  padding: 8px 24px 8px 16px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: #BCBCBC;
+  border: 1px solid #BCBCBC;
+  border-radius: 4px;
+  outline: none;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.custom-button-red {
+  width: 315px;
+  height: 40px;
+  padding: 8px 24px 8px 16px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: #fff;
+  background-color: #E50914;
+  border-radius: 4px;
+  border: 1px solid #E50914;
+  outline: none;
+}
+
+.custom-button-grey {
+  width: 315px;
+  height: 40px;
+  padding: 12px 24px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: white;
+  border-radius: 4px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  outline: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.forgot-link {
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 400;
+  font-family: 'Montserrat', sans-serif;
+  color: white;
+}
+
+.checkbox-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.custom-checkbox-label {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  color: white;
+}
+
+.custom-checkbox {
+  border: 1px solid white;
+  border-radius: 2px;
+  width: 18px;
+  height: 18px;
+}
+
+.form-text {
+  display: flex;
+  gap: 5px;
+}
+
+.textone {
+  font-size: 'Montserrat', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: rgb(189, 179, 179);
+}
+
+.signup-link {
+  font-size: 'Montserrat', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: white;
+  text-decoration: none;
+}
+
+.form-container-inner-lower {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.recaptcha {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  color: #808080;
+}
+
+.recaptcha-link {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  color: #0071EB;
+  text-decoration: none;
+}
+
+.text-center {
+  color: #808080;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.footer-links-wrapper {
+  display: flex;
+  justify-content: center;
+  gap: 40px; 
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.footer-column {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.footer-column a,p {
+  font-size: 14px;
+  font-weight: 400;
+  color: #ffffff;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.signupfooter {
+  background-color: rgba(0, 0, 0, 0.6);
+  height: 366px;
+  width: 100%;
+  margin-top: 50px !important;
+}
+
+.language-select {
+  background-color: rgba(0, 0, 0, 0.5);
+  width: 130px;
+  height: 32px;
+  color: white !important;
+  font-size: 12px !important;
+  font-weight: 500;
+  border: 1px solid #d3d3d3;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-family: 'Montserrat', sans-serif;
+  outline: none;
+  appearance: none;
+
+   background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 140 140' xmlns='http://www.w3.org/2000/svg'%3E%3Cpolygon points='70,100 40,60 100,60' fill='white'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  background-size: 12px;
+  background-size: 20px;
+}
+
+.language-select option {
+  color: black; 
+}
+
+/* ============================
+   📱 Small Screens: <768px 
+============================ */
+@media (max-width: 767px) {
+
+  body, html {
+  height: 130vh;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  }
+
+  .signupheader {
+    margin-left: 30px;
+    margin-right: 30px;
+  }
+
+  .logo {
+    width: 120px;
+    height: auto;
+    margin: 30px 130px;
+  }
+
+  .form-container {
+    width: 100%;
+    height: auto;
+    border-radius: 0;
+    padding: 20px 10px;
+  }
+
+  .form-container-inner {
+    width: 100%;
+    height: auto;
+    margin-top: 20px;
+    gap: 15px;
+  }
+
+  .custom-input,
+  .custom-button-red,
+  .custom-button-grey {
+    width: 100%;
+  }
+
+  .form-content {
+    gap: 15px;
+  }
+
+  .signupfooter {
+    padding: 20px;
+    text-align: center;
+  }
+
+  .form-title {
+    font-size: 26px;
+    text-align: center;
+  }
+
+  .textone,
+  .signup-link,
+  .forgot-link,
+  .recaptcha,
+  .recaptcha-link {
+    font-size: 14px;
+    text-align: center;
+  }
+}
+
+/* ============================
+   📱 Extra Small Screens: <480px 
+============================ */
+@media (max-width: 480px) {
+  .form-container-inner {
+    padding: 0 10px;
+  }
+
+  .form-title {
+    font-size: 22px;
+  }
+
+  .custom-input,
+  .custom-button-red,
+  .custom-button-grey {
+    font-size: 14px;
+    height: 45px;
+  }
+
+  .custom-checkbox-label {
+    font-size: 14px;
+  }
+
+  .recaptcha {
+    font-size: 12px;
+  }
+}

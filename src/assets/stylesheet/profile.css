@@ -1,0 +1,59 @@
+profile-wrapper {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  
+}
+
+.profilepage {
+  background-color: rgba(0, 0, 0, 0.9);
+  min-height: 100vh;
+  padding-top: 150px;
+}
+
+.profilerow1 p{
+  line-height: 40px;
+  font-size: 50px;
+  color: white;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 400;
+}
+
+.profilecard-up {
+  width: 144px;
+  height: 144px;
+  border-radius: 4px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.profilecard-down p{
+  display: flex;
+  justify-content: center;
+  line-height: 40px;
+  font-size: 18px;
+  color: #808080;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 500;
+}
+
+.usersbtn {
+  background-color: transparent;
+  border: 1px solid #808080;
+  outline: none;
+}
+
+.usersbtn p {
+ display: flex;
+  justify-content: center;
+  line-height: 40px;
+  font-size: 18px;
+  color: #808080;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 500;
+  padding: 0 15px 0 15px;
+  margin: 0px;
+}
